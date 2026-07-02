@@ -1,0 +1,38 @@
+html {
+  /* px signifie "pixels". La taille de police de base est maintenant de 10
+     pixels de haut */
+  font-size: 10px;
+  /* Remplacez EMPLACEMENT par la valeur de la propriété font-family obtenue
+     depuis Google Fonts */
+  font-family: "cormorant Garamond", serif;
+} 
+h1 {
+  font-size: 60px;
+  text-align: center;
+  text-shadow: 3px 4px 2px #201e1e;
+  color: #ec6028;
+}
+
+p,
+li {
+  font-size: 16px;
+  line-height: 2;
+  letter-spacing: 1px;
+}  
+html {
+  background-color: #0dec3d;
+}
+body {
+  width: 80%;
+  margin: 20px auto;
+  background-color: #a0b9a0;
+  padding: 0 20px 20px 20px;
+  border: 10px solid white;
+  box-sizing: border-box;
+}
+img {
+  max-width: 50%;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
